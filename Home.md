@@ -1,2 +1,1 @@
-# Dapp documentation
-[Chef](../blob/master/doc/chef.md)
+## [Chef](../blob/master/doc/chef.md)
