@@ -1,1 +1,1 @@
-[Chef](../blob/master/doc/chef.md)
+[Documentation](../blob/master/README.md)
